@@ -1,0 +1,23 @@
+body {
+    background-color: #f8e7e7;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+.container {
+    background-color: rgb(233, 162, 162);
+    padding: 20px;
+    width: 60%;
+    margin: auto;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+button {
+    background-color: #3498db;
+    color: rgb(222, 228, 222);
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
